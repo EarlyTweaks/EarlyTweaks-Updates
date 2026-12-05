@@ -1,8 +1,8 @@
 {
-  "version": "3.87.43",
-  "notes": "Couleurs des enregistrements corrigées (balisage colorimétrique), qualité d'enregistrement automatique selon la config (60 Mbps en natif avec carte GPU dédiée).",
-  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.43.asar",
-  "sha256": "11f05c3cfd1a46ec186188de071cccac92865e390ee647da03bb0d39cbb76e46",
-  "size": 18695373,
-  "at": "2026-12-05T18:24:33.413Z"
+  "version": "3.87.45",
+  "notes": "Correctif : le réessai de verrou au lancement se déclenche maintenant dans tous les cas, plus de lancement qui échoue silencieusement si une ancienne instance traîne quelques secondes.",
+  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.45.asar",
+  "sha256": "e03e38eb5e3c454f3b7f381ec9e7b7d11bca7cf079257ba201419f94b8be2dcd",
+  "size": 18696729,
+  "at": "2026-12-05T18:51:13.728Z"
 }
