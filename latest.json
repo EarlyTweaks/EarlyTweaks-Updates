@@ -1,8 +1,8 @@
 {
-  "version": "3.87.41",
-  "notes": "RVB (OpenRGB), clips, corrections",
-  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.41.asar",
-  "sha256": "32bb21f4ce60005b04c00e5deb99acbbf2036d47e5069367a393f53e39ba5409",
-  "size": 18698336,
-  "at": "2026-12-05T17:58:23.903Z"
+  "version": "3.87.43",
+  "notes": "Couleurs des enregistrements corrigées (balisage colorimétrique), qualité d'enregistrement automatique selon la config (60 Mbps en natif avec carte GPU dédiée).",
+  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.43.asar",
+  "sha256": "11f05c3cfd1a46ec186188de071cccac92865e390ee647da03bb0d39cbb76e46",
+  "size": 18695373,
+  "at": "2026-12-05T18:24:33.413Z"
 }
