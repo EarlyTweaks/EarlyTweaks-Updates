@@ -1,8 +1,8 @@
 {
-  "version": "3.87.36",
-  "notes": "Version initiale",
-  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.36.asar",
-  "sha256": "95699c24a1a5180427f85c43c131a6a15bf217eb584ad6697eaba68ef75de67e",
-  "size": 18683932,
-  "at": "2026-12-05T17:36:36.976Z"
+  "version": "3.87.41",
+  "notes": "RVB (OpenRGB), clips, corrections",
+  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.41.asar",
+  "sha256": "32bb21f4ce60005b04c00e5deb99acbbf2036d47e5069367a393f53e39ba5409",
+  "size": 18698336,
+  "at": "2026-12-05T17:58:23.903Z"
 }
