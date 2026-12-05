@@ -1,8 +1,8 @@
 {
-  "version": "3.87.50",
-  "notes": "Correctif important : un réglage désactivé manuellement dans Réglages (ex. Game Bar) pouvait se réactiver tout seul au lancement suivant du jeu — la séquence de boost ignorait les désactivations volontaires. Corrigé : ce qui est désactivé reste désactivé.\n\nCorrectif performance : l'enregistrement de clips passait en priorité CPU haute même en encodage logiciel (sans carte GPU compatible), ce qui pouvait faire chuter fortement les FPS pendant la capture — priorité haute réservée maintenant au cas où le GPU encode.\n\nMiniatures ajoutées pour les vidéos importées en fond animé.",
-  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.50.asar",
-  "sha256": "804a46ff37b20abd842fe449ede5e8b5e06b8a492e8cb56312d77c2a64063e1b",
-  "size": 18700069,
-  "at": "2026-12-05T20:17:21.113Z"
+  "version": "3.87.53",
+  "notes": "Les mods FiveM NoBush et NoWater ne sont plus ré-appliqués automatiquement au démarrage : ils restent exactement dans l'état où tu les as laissés et ne changent le jeu que sur un clic.\n\nCorrigé : un mod anti-végétation qui se réactivait tout seul au lancement pouvait surprendre sur les serveurs qui l'interdisent.",
+  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.53.asar",
+  "sha256": "5f6cafcd9f27097ea2a69bc9e6d26f6e97c83251a422cca655397eb94f96336b",
+  "size": 18703958,
+  "at": "2026-12-05T21:02:53.567Z"
 }
