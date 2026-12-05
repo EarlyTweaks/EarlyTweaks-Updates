@@ -1,8 +1,8 @@
 {
-  "version": "3.87.54",
-  "notes": "Correctif visuel : un léger contour rectangulaire pouvait rester visible autour des notifications à l'écran (clip enregistré, etc.), de l'overlay FPS/ping et du viseur personnalisé — fenêtres maintenant réglées en transparence totale pour que seule la carte arrondie reste visible, sans bord parasite.",
-  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.54.asar",
-  "sha256": "0b009951f7c9ebc6a2feb3faf9862e98e1ce8e710cc0dbcb5e524dedbf9cb62b",
-  "size": 18704352,
-  "at": "2026-12-05T21:14:12.112Z"
+  "version": "3.87.55",
+  "notes": "Clips bien plus légers : le débit vidéo a été nettement baissé (en dessous des réglages recommandés par Medal à résolution équivalente) pour que les fichiers restent faciles à partager sur Discord, tout en resserrant la qualité de l'encodeur pour garder une image aussi nette malgré le débit plus bas. Un clip de 30s passe d'environ 130-260 Mo à environ 25-70 Mo selon la config, contre 30-50 Mo chez Medal.",
+  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.55.asar",
+  "sha256": "24abe74dc6a40dc8d445a3f2de65c7fc01d4348f85672ac481d755c08331121c",
+  "size": 18711916,
+  "at": "2026-12-05T22:38:59.150Z"
 }
