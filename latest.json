@@ -1,8 +1,8 @@
 {
-  "version": "3.87.70",
-  "notes": "Audit complet du moteur d'optimisation (60+ réglages Windows/réseau/FiveM/Roblox/ROB RUN relus un par un) : rien de cassé trouvé en plus de ce qui a déjà été corrigé cette semaine. Nouveau réglage manuel : désactivation des services Xbox Live en arrière-plan (XblAuthManager, XblGameSave, XboxGipSvc, XboxNetApiSvc), recommandation officielle Microsoft/CIS pour un PC qui ne joue pas sur Xbox Live.",
-  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.70.asar",
-  "sha256": "f10007f611b0dbdc5ad6f2aeea1ce7bcde75d8be5069261e1f477d80a6fbb24b",
-  "size": 18956158,
-  "at": "2026-12-06T17:05:00.719Z"
+  "version": "3.87.73",
+  "notes": "Fix important : le redémarrage interne de l'app (bouton Redémarrer / après une mise à jour) pouvait échouer en silence en version portable — aucune fenêtre, rien dans les journaux (course avec le nettoyage du dossier temporaire d'extraction). Fix important : l'optimisation mémoire au lancement (Boost + FiveM) vidait la RAM active de TOUS les processus en arrière-plan y compris ceux ouverts (Discord, Voicemeeter, overlays...), ce qui faisait ramer/geler tout le PC au moment de lancer le jeu — elle ne touche plus qu'aux processus sans fenêtre visible.",
+  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.73.asar",
+  "sha256": "64c471c03ef165aa0f3daf95e314992d19a20a4c4a18aaa892d3e81dac6dfec2",
+  "size": 18962606,
+  "at": "2026-12-06T21:49:04.625Z"
 }
