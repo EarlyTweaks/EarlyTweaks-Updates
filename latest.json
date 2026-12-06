@@ -1,8 +1,8 @@
 {
-  "version": "3.87.56",
-  "notes": "v3.87.56 : 8 nouveaux fonds d'écran ajoutés au catalogue (Photo, Abstrait, Anime, Noir & blanc...) + nouveautés esthétique : transparence de la barre des tâches réglable et option pour masquer les icônes du bureau, pour un Windows plus propre",
-  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.56.asar",
-  "sha256": "6083b521a3f463621d11896dd684aff23be5f510a4b9705b0cb6c7c5679f0868",
-  "size": 18934131,
-  "at": "2026-12-05T22:59:57.349Z"
+  "version": "3.87.58",
+  "notes": "NoBush : quand tu le désactives, tous les fichiers commençant par « trees » dans citizen\\common\\shaders\\db sont supprimés (ou remis d'origine quand une sauvegarde existe) — plus aucun reste. L'activation ne change pas, elle dépose exactement les mêmes fichiers qu'avant.",
+  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.58.asar",
+  "sha256": "f4ab2a2d562e88a3d135ae182132a409cc230ffdb40c8d923d866dd9c0c76639",
+  "size": 18935591,
+  "at": "2026-12-05T23:56:44.770Z"
 }
