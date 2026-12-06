@@ -1,8 +1,8 @@
 {
-  "version": "3.87.58",
-  "notes": "NoBush : quand tu le désactives, tous les fichiers commençant par « trees » dans citizen\\common\\shaders\\db sont supprimés (ou remis d'origine quand une sauvegarde existe) — plus aucun reste. L'activation ne change pas, elle dépose exactement les mêmes fichiers qu'avant.",
-  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.58.asar",
-  "sha256": "f4ab2a2d562e88a3d135ae182132a409cc230ffdb40c8d923d866dd9c0c76639",
-  "size": 18935591,
-  "at": "2026-12-05T23:56:44.770Z"
+  "version": "3.87.59",
+  "notes": "v3.87.57 : correction du bug \"Moteur indisponible (NO_WORKERW)\" qui empêchait certains PC d'activer un fond d'écran animé — le moteur retente plusieurs fois et a maintenant un plan B fiable si Explorer ne crée pas la fenêtre habituelle",
+  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.59.asar",
+  "sha256": "06462ccea6b1f179ffdbb3ca328642c43d59ec3b08d2881760f595675f8c93d9",
+  "size": 18936852,
+  "at": "2026-12-06T05:45:46.712Z"
 }
