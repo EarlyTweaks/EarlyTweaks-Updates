@@ -1,8 +1,8 @@
 {
-  "version": "3.89.2",
-  "notes": "Correctif Aimlabs : le tir ne touchait quasiment jamais les cibles (la zone de détection du clic était beaucoup trop petite par rapport à la taille réelle affichée des cibles). Le tir utilise maintenant une vraie détection 3D (comme viser avec une arme), qui correspond exactement à ce qui est affiché à l'écran, pour les sphères comme pour les mannequins.",
-  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.89.2.asar",
-  "sha256": "410d4602e457467e36105b40d68fe4dd34624b6ac7fc1ebed56f547a2f8d0f98",
-  "size": 20243032,
-  "at": "2026-12-07T16:41:51.000Z"
+  "version": "3.89.6",
+  "notes": "Correctif enregistrement : quand le réglage « Capturer uniquement une fenêtre précise » (ex: FiveM) était actif et que cette méthode plantait (erreur I/O ponctuelle, ça arrive), tout l'enregistrement s'arrêtait net sans aucun secours. Bascule automatique maintenant sur la capture plein écran classique si ça arrive, au lieu de tout arrêter.",
+  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.89.6.asar",
+  "sha256": "a71d16aad22fae8235452055b903357d1ce2c09abce804118b583f2b04e06dab",
+  "size": 20249011,
+  "at": "2026-12-07T18:18:34.364Z"
 }
