@@ -1,8 +1,8 @@
 {
-  "version": "3.87.73",
-  "notes": "Fix important : le redémarrage interne de l'app (bouton Redémarrer / après une mise à jour) pouvait échouer en silence en version portable — aucune fenêtre, rien dans les journaux (course avec le nettoyage du dossier temporaire d'extraction). Fix important : l'optimisation mémoire au lancement (Boost + FiveM) vidait la RAM active de TOUS les processus en arrière-plan y compris ceux ouverts (Discord, Voicemeeter, overlays...), ce qui faisait ramer/geler tout le PC au moment de lancer le jeu — elle ne touche plus qu'aux processus sans fenêtre visible.",
-  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.87.73.asar",
-  "sha256": "64c471c03ef165aa0f3daf95e314992d19a20a4c4a18aaa892d3e81dac6dfec2",
-  "size": 18962606,
-  "at": "2026-12-06T21:49:04.625Z"
+  "version": "3.89.2",
+  "notes": "Correctif Aimlabs : le tir ne touchait quasiment jamais les cibles (la zone de détection du clic était beaucoup trop petite par rapport à la taille réelle affichée des cibles). Le tir utilise maintenant une vraie détection 3D (comme viser avec une arme), qui correspond exactement à ce qui est affiché à l'écran, pour les sphères comme pour les mannequins.",
+  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.89.2.asar",
+  "sha256": "410d4602e457467e36105b40d68fe4dd34624b6ac7fc1ebed56f547a2f8d0f98",
+  "size": 20243032,
+  "at": "2026-12-07T16:41:51.000Z"
 }
