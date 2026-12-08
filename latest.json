@@ -1,8 +1,8 @@
 {
-  "version": "3.89.6",
-  "notes": "Correctif enregistrement : quand le réglage « Capturer uniquement une fenêtre précise » (ex: FiveM) était actif et que cette méthode plantait (erreur I/O ponctuelle, ça arrive), tout l'enregistrement s'arrêtait net sans aucun secours. Bascule automatique maintenant sur la capture plein écran classique si ça arrive, au lieu de tout arrêter.",
-  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.89.6.asar",
-  "sha256": "a71d16aad22fae8235452055b903357d1ce2c09abce804118b583f2b04e06dab",
-  "size": 20249011,
-  "at": "2026-12-07T18:18:34.364Z"
+  "version": "3.94.0",
+  "notes": "🔧 Valorant introuvable corrigé : le vrai chemin d'installation de Riot Client est maintenant détecté automatiquement (plus besoin qu'il soit dans Program Files). 🔄 Mises à jour : l'app ne revérifiait plus rien une fois minimisée (donc jamais après avoir lancé un jeu) — corrigé. 🎮 GPU à 100% à l'ouverture de l'app : l'enregistreur de clips tournait en permanence par erreur (encodage GPU 24/7, même hors jeu) — corrigé, il ne tourne plus que pendant une vraie partie.",
+  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.94.0.asar",
+  "sha256": "dd76c49b56d447dfaa0d892e420bf693e6a4573f9652d8f8a3c9c15be48efc0a",
+  "size": 20496944,
+  "at": "2026-12-08T17:54:37.381Z"
 }
