@@ -1,8 +1,8 @@
 {
-  "version": "3.104.0",
-  "notes": "Correctif important : la zone d'entraînement Aimlabs faisait tourner la carte graphique à fond en arrière-plan en continu, même une fois l'entraînement terminé et la fenêtre cachée/minimisée (c'était la vraie cause du bruit de ventilo et de la charge GPU à 100% qui revenait sans raison apparente). Le rendu 3D s'arrête maintenant dès que la fenêtre n'est plus active/visible, et après quelques secondes d'inactivité.",
-  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.104.0.asar",
-  "sha256": "d752f5c7412d60baa3f307166517cd7b95519ff456f3a8ec0eebe947828f5d2f",
-  "size": 20556925,
-  "at": "2026-12-09T21:07:03.685Z"
+  "version": "3.106.0",
+  "notes": "Mode Potato : vrai réglage graphique (comme Fortnite/ROB RUN) pour FiveM aussi, en modifiant directement gta5_settings.xml — avant ça ne faisait qu'un réglage pilote NVIDIA subtil qui ne se voyait presque pas.",
+  "asar": "https://raw.githubusercontent.com/EarlyTweaks/EarlyTweaks-Updates/main/app-3.106.0.asar",
+  "sha256": "550640be17218ee70dd0d1481b36be747b05102b2a03ecb8382310edbcfce976",
+  "size": 20562636,
+  "at": "2026-12-10T16:44:39.349Z"
 }
